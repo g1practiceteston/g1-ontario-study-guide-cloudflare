@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://g1-ontario-study-guide.pages.dev/sitemap.xml
